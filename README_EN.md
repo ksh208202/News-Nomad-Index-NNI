@@ -2,7 +2,7 @@
 ### Measuring News Consumption Patterns Through Composite Index Design and Clustering
 
 > This repository is a fork of the original team repository ([admixtureofus/News-Nomad-Index-NNI-](https://github.com/admixtureofus/News-Nomad-Index-NNI-)) from a 4-member team project, kept here as part of my portfolio.
->
+
 ## My Role (Sohyun Kim)
 
 - **Initial index design:** First proposed the core NNI structure, combining channel dispersion (Shannon entropy) and departure from publishers (tiers 0/1/2) with equal 0.5:0.5 weights, and ran the first clustering. The team later refined the departure component into a frequency-weighted version for the final index.
