@@ -1,6 +1,16 @@
 # News Nomad Index (NNI)
 ### Measuring News Consumption Patterns Through Composite Index Design and Clustering
 
+> This repository is a fork of the original team repository ([admixtureofus/News-Nomad-Index-NNI-](https://github.com/admixtureofus/News-Nomad-Index-NNI-)) from a 4-member team project, kept here as part of my portfolio.
+>
+> ## My Role (Sohyun Kim)
+
+- **Initial index design:** First proposed the core NNI structure, combining channel dispersion (Shannon entropy) and departure from publishers (tiers 0/1/2) with equal 0.5:0.5 weights, and ran the first clustering. The team later refined the departure component into a frequency-weighted version for the final index.
+- **Spurious-correlation check:** Resolved an open limitation the team had flagged — whether H_norm measured total usage rather than diversity (r = 0.824). Using partial correlation, the correlation dropped to 0.142 when controlling for channel count, while H_norm stayed correlated with channel count (0.837) when controlling for total usage, showing that H_norm reflects channel breadth. This became the team's official validity argument.
+- **Sensitivity analysis:** Re-ran the clustering with H_pure, a usage-adjusted entropy, to check whether the segment structure was reproduced.
+- **Aggregation and clustering setup:** Computed the index and clusters from combined weekday and weekend usage (adopted in the final analysis), and ran a grid search over the weight (α) and number of clusters (K), showing the weight had little effect.
+- **Service design:** Proposed a B2B distribution engine that recommends channels and content formats for a given article and target segment, which became the B2B side of the final service.
+  
 ## Overview
 
 The **News Nomad Index (NNI)** is a composite indicator designed to characterize how people consume news across channels with different levels of proximity to original news sources.
